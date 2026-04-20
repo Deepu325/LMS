@@ -1,0 +1,12 @@
+# GSD planning docs (local only)
+.planning/
+
+# Claude config directory
+.claude/
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
